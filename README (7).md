@@ -83,8 +83,7 @@ Explainable, federated and uncertainty-aware deep learning for knee osteoarthrit
 ### 🩺 [Cancer Detection](https://github.com/ericlakshman28/Cancer-Detection-Project)
 **machine learning project**
 
-EDIT: one line on what it detects and from what data.
-
+deep learning for breast cancer detection.
 `Python` `Jupyter`
 
 </td>
@@ -93,7 +92,7 @@ EDIT: one line on what it detects and from what data.
 ### 🚗 [IR Robot Car](https://github.com/ericlakshman28/ir-robot-car)
 **hardware project**
 
-EDIT: one line on what the car does (e.g. avoids obstacles with infrared sensors).
+Built a mini robot car
 
 `Hardware` `Sensors`
 
@@ -105,7 +104,7 @@ EDIT: one line on what the car does (e.g. avoids obstacles with infrared sensors
 ### 🥊 [AI Boxing Coach](https://github.com/ericlakshman28/AI-Boxing-Coach)
 **personal project · because I love boxing**
 
-EDIT: one line on what it does (e.g. tracks punches with computer vision).
+Little boxing project for coaching.
 
 `Python`
 
@@ -115,7 +114,7 @@ EDIT: one line on what it does (e.g. tracks punches with computer vision).
 ### 📄 [AI Document Assistant](https://github.com/ericlakshman28/ai-document-assistant)
 **AI project**
 
-EDIT: one line on what it does (e.g. answers questions about your documents).
+I built an AI document assistant to help analyse documents.
 
 `Python`
 
@@ -127,7 +126,7 @@ EDIT: one line on what it does (e.g. answers questions about your documents).
 ### 📰 [Fake News Detection](https://github.com/ericlakshman28/Fake-News-Project)
 **group project**
 
-EDIT: one line on the approach and your role in the team.
+Group project to help society.
 
 `Python` `Jupyter`
 
